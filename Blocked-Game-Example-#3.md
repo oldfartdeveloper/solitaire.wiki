@@ -1,4 +1,4 @@
-<img src="LockedGame3.png" alt="Simplest Blocked Case" width="70%" height="70%">
+<img src="https://github.com/oldfartdeveloper/solitaire/wiki/images/ExampleGames/BlockedGame3.png" alt="Simplest Blocked Case" width="70%" height="70%">
 
 1. The most notable problem is in the *tableau* column 1 where <span style="color:red">3❤️</span> or <span style="color:red">3♦️</span> are blocking the 2♣️ card at the bottom.
 1. Can we move the 2♣️ to the *foundation*? Only if the A♣️ can be exposed in column 2.
