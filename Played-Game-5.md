@@ -1,5 +1,3 @@
-# Played Game 5
-
 This game was tough but playable.
 
 <img src="https://github.com/oldfartdeveloper/solitaire/wiki/images/ExampleGames/PlayedGame5.png" alt="Blocked Case" width="70%" height="70%">
