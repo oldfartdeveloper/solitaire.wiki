@@ -1,4 +1,4 @@
-[[/images/ExampleGames/BlockedGame1.png|Simplest Blocked Case]]
+<img src="https://github.com/oldfartdeveloper/solitaire/wiki/images/ExampleGames/BlockedGame1.png" alt="Simplest Blocked Case" width="60%" height="60%">
 
 Here's an example of a typical unsolveable card deal:
 
