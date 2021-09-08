@@ -1,5 +1,3 @@
-# Locked Game Example 2
-
 <img src="https://github.com/oldfartdeveloper/solitaire/wiki/images/ExampleGames/BlockedGame2.png" alt="Example Blocked Case" width="60%" height="60%">
 
 Here's an example of a *probably* unsolvable card deal:
