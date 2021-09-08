@@ -61,10 +61,10 @@ Note: if you find some of the cards on the right don't respond to mousedown, mak
 
 ## Examples of Blocked Games
 
-* [Blocked Game #1](/doc/BlockedGameExamples/BlockedGame1.md)
-* [Blocked Game #2](/doc/BlockedGameExamples/BlockedGame2.md)
-* [Blocked Game #3](/doc/BlockedGameExamples/BlockedGame3.md)
-* [Blocked Game #4](/doc/BlockedGameExamples/BlockedGame4.md)
+* [Blocked Game #1](https://github.com/oldfartdeveloper/solitaire/wiki/BlockedGame1.md)
+* [Blocked Game #2](https://github.com/oldfartdeveloper/solitaire/wiki/BlockedGame2.md)
+* [Blocked Game #3](https://github.com/oldfartdeveloper/solitaire/wiki/BlockedGame3.md)
+* [Blocked Game #4](https://github.com/oldfartdeveloper/solitaire/wiki/BlockedGame4.md)
 
 ## Links
 
