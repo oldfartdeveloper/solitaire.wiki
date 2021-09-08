@@ -129,6 +129,6 @@ And, here we start the game again:
 
 Here's the final result:
 
-<img src="BlockedGame2W2.png" width="70%" alt="Game success replay" height="70%">
+<img src="https://github.com/oldfartdeveloper/solitaire/wiki/images/ExampleGames/BlockedGame2W2.png" width="60%" alt="Game success replay" height="60%">
 
 It's interesting as this is not quite the same result as the previous success result screen.  There's more than one road to Rome. 😬
