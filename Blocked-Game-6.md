@@ -1,0 +1,1 @@
+https://github.com/oldfartdeveloper/solitaire/wiki/images/ExampleGames/
