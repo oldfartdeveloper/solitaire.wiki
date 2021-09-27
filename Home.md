@@ -1,4 +1,4 @@
-# solitaire.hs
+# solitaire
 
 > HINT: branch "work" is currently the branch you should use if you want to work
 > with the most recent working version.
@@ -61,11 +61,7 @@ Note: if you find some of the cards on the right don't respond to mousedown, mak
 
 ## Examples of Blocked Games
 
-* [Blocked Game #1](/doc/BlockedGameExamples/BlockedGame1.md)
-* [Blocked Game #2](/doc/BlockedGameExamples/BlockedGame2.md)
-* [Blocked Game #3](/doc/BlockedGameExamples/BlockedGame3.md)
-* [Blocked Game #4](/doc/BlockedGameExamples/BlockedGame4.md)
-* [Blocked Game #8](/doc/BlockedGameExamples/Blocked-Game-8.md)
+There are examples of blocked (and successfully played) games in the wiki.
 
 ## Links
 
