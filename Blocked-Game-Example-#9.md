@@ -1,4 +1,4 @@
-<img src="https://github.com/oldfartdeveloper/solitaire/wiki/images/ExampleGames/Blocked-game-8.png" alt="Blocked Case" width="70%" height="70%">
+<img src="https://github.com/oldfartdeveloper/solitaire/wiki/images/ExampleGames/Blocked-game-9.png" alt="Blocked Case" width="70%" height="70%">
 
 This is a classic blocking:
 
