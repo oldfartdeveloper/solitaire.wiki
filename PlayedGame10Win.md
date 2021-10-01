@@ -1,7 +1,19 @@
-<img src="https://github.com/oldfartdeveloper/solitaire/wiki/images/ExampleGames/Blocked-game-9.png" alt="Blocked Case" width="70%" height="70%">
+<img src="https://github.com/oldfartdeveloper/solitaire/wiki/images/ExampleGames/PlayedGame10Init.png" alt="Played Case" width="70%" height="70%">
 
-This is a classic blocking:
+As you can see there are several obstacles that were solved for the win.  Here're the steps:
 
-1. In *tableau* columns 1 and 4, the two red 9's are blocked by the two red 7's.
-1. Since the white 8's are in the *waste*, they will never have any red 9's to play to.
-1. The red 7's cannot be played into the *foundation*, since the two red aces are blocked in column 1.
+1. Play any *aces* and *twos* cards that you can to the *foundatain*.  That leaves the following:
+
+<img src="https://github.com/oldfartdeveloper/solitaire/wiki/images/ExampleGames/PlayedGame10Start.png" alt="Played Case" width="70%" height="70%">
+
+I didn't record the steps but the game is playable.  See if you can play again and record the steps.
+
+Hints: 
+
+1.  The JC is the most important card to expose so that the 10H can be played to it.
+1.  Get the 7S out there so that you can play the 6H to it.
+1.  I had to use the *foundation* to get the 5H and the 9D out of the way.
+
+And here's the end result:
+
+<img src="https://github.com/oldfartdeveloper/solitaire/wiki/images/ExampleGames/PlayedGame10Win.png" alt="Played Case" width="70%" height="70%">
