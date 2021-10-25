@@ -1,4 +1,4 @@
-<img src="https://github.com/oldfartdeveloper/solitaire/wiki/images/ExampleGames/BlockedGame11.png" alt="Blocked Case" width="70%" height="70%">
+<img src="https://github.com/oldfartdeveloper/solitaire/wiki/images/ExampleGames/BlockedGame12.png" alt="Blocked Case" width="70%" height="70%">
 
 This game is unsolveable:
 
