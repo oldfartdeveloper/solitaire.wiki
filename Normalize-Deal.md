@@ -1,3 +1,5 @@
+> IN PROGRESS
+
 # Background
 
 One of the objectives of this project is to automate playing this Solitaire game at a high skill level.  Ultimately, the game will not only learn to play towards the objective that all of the *tableau* cards are turned faceup, but it will also identify when it is not logically possible to do so.
