@@ -46,3 +46,23 @@ The game will be "preserved" with the following swaps.  Note that the number fol
 | **<span style="color:red">Red</span> 2 blk** | 2: <span style="color:red">**♦️**</span> | 1: **♣️**                                | 3: **♠️**                                | 4: <span style="color:red">**❤️**</span> |
 | **<span style="color:red">Red</span> 2 blk** | 3: <span style="color:red">**♦️**</span> | 1: **♣️**                                | 2: **♠️**                                | 4: <span style="color:red">**❤️**</span> |
 | **<span style="color:red">Red</span> 2 blk** | 4: <span style="color:red">**❤️**</span> | 2: **♠️**                                | 1: **♣️**                                | 3: <span style="color:red">**♦️**</span> |
+
+# Miscellaneous
+
+Some ideas on extending **normalization** further.
+
+## Tableau Columns of the Same Height
+
+An important axiom for this variation of Solitaire is that, in the *tableau*, the positions of the columns are not relevant to the play of the game.  In other words, if I have columns 1 through 7, these columns can be in any position with respect to each other:
+
+* 1 2 3 4 5 6 7
+* 7 6 5 4 3 2 1
+* 1 3 5 7 2 4 6
+* 2 4 6 1 3 5 7
+* ...
+
+The above are all still exactly the same game.
+
+### Epiphany
+
+This becomes an interesting game-solving research experiment if columns are dealt with some (or all) of the columns having the same number of cards.  Could not potential game variations be further normalized for identically-sized columns?  If so, then it seems reasonable to introduce a class of Solitaire game variations to extensively play and test games with identically-sized columns.  These games could be extensively normalized to subtantially reduce the complete set of deal variations.
